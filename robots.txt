@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://trendtrove.pages.dev/sitemap.xml
